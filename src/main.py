@@ -7,5 +7,11 @@ STARTERS = ["Synths", "Vocals", "Drums", "Bass"]
 MIN_BPM = 120
 MAX_BPM = 200
 
+while True:
+    user_input = input("Any key to roll or 'q' to to quit: ")
 
-print(f"Hello World {random.randint(1, 10)}")
+    if user_input.lower() == "q":
+        print("Goodbye")
+        break
+
+    print(user_input)
