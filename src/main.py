@@ -14,4 +14,7 @@ while True:
         print("Goodbye")
         break
 
-    print(user_input)
+    print(f"BPM: {random.randint(MIN_BPM, MAX_BPM)}")
+    print(f"Key: {random.choice(KEYS)}")
+    print(f"Mode: {random.choice(MODES)}")
+    print(f"Start with: {random.choice(STARTERS)}")
