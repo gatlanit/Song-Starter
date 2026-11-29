@@ -19,7 +19,7 @@ A Python CLI tool to generate random music parameters to help musicians create a
 
 - Filter by genre
 - CLI arguments to customize randomization paramaters (i.e BPM: 120-140 instead of default ranges)
-- Image to MIDI - Upload an image you are inspired by, parse colors with ```numpy```` to map colors from color wheel to circle of fifths, and generate MIDI to use in music programs (Maybe using```Mido``` or ```pretty_midi``` python module)
+- Image to MIDI - Upload an image you are inspired by, parse colors with ```numpy``` to map colors from color wheel to circle of fifths, and generate MIDI to use in music programs (Maybe using```Mido``` or ```pretty_midi``` python module)
 
 ## Tech Stack
 
