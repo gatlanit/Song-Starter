@@ -1,6 +1,6 @@
 # Song-Starter
 
-A Python CLI tool to generate random music paramaters to help musicians create a base from.
+A Python CLI tool to generate random music parameters to help musicians create a base from.
 
 ## Project Goals
 
@@ -8,10 +8,10 @@ A Python CLI tool to generate random music paramaters to help musicians create a
 
 ## MVP Scope
 
-- Random BPM Generator (80-200)
+- Random BPM Generator (120-200)
 - Randomly pick between a list of keys and modes.
 - Selects a instrument or source of sound to start with
-- Ability to re-roll paramaters
+- Ability to re-roll parameters
 
 <img width="481" height="532" alt="song-starter_system-diagram drawio" src="https://github.com/user-attachments/assets/4757109d-9352-4ec2-bac3-5a94d9377434" />
 
